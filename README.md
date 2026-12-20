@@ -1,17 +1,17 @@
 # `.github` - Configuration Institutionnelle de `Lorein-PWA-Engineering`
 
-> **Depot special GitHub hebergeant la vitrine publique de l'organisation et les modeles communautaires.**
+> **Depot special GitHub hebergeant la vitrine publique de l'organisation et les informations communautaires.**
 
 ---
 
 ## 1. Perimetre et Responsabilite
 
-* **Inclus :** Profil public de l'organisation (`profile/README.md`), fichiers de gouvernance communautaire publics (`SECURITY.md`, `SUPPORT.md`) et licence publique (`LICENSE`).
-* **Exclus :** Tout code source applicatif (`pwa-platform-core`), outillage CLI interne (`pwa-*-worker`), documentation d'architecture privee (`pwa-governance-master`) ou workflow CI/CD deployant des secrets (`STANDARD-0038`).
+* **Inclus :** Profil public de l'organisation (`profile/README.md`), notice institutionnelle (`README.md`), journal des publications publiques (`CHANGELOG.md`) et licence (`LICENSE`).
+* **Exclus :** Tout code source applicatif, outillage interne, documentation d'architecture privee ou automatisation manipulant des secrets.
 
-## 2. Regles de Visibilite et Securite (`STANDARD-0024`, `STANDARD-0042`)
+## 2. Regles de Visibilite et Securite
 
-Ce depot etant **Public**, tout fichier commite ici est visible sur Internet. Il est strictement interdit d'y inscrire des liens vers des artefacts prives, des identifiants d'infrastructure ou des adresses e-mail personnelles (`STANDARD-0006`).
+Ce depot etant **Public**, l'ensemble de son contenu est librement consultable sur Internet. Il est strictement interdit d'y publier des references internes confidentielles, des identifiants d'infrastructure ou des donnees personnelles.
 
 ## 3. Propriete Intellectuelle
 
